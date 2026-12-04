@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Saltmarsh — Coastal kitchen &amp; raw bar</title>
+  <meta name="description" content="Saltmarsh is a coastal kitchen and raw bar on Portland's waterfront, cooking whatever the day boats bring in.">
+  <meta name="theme-color" content="#111513">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/img/terrace.jpg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- ============ Header ============ -->
+  <header class="nav" data-nav>
+    <div class="nav__inner">
+      <a href="#top" class="nav__logo" aria-label="Saltmarsh, back to top">Saltmarsh</a>
+      <nav class="nav__links" aria-label="Main">
+        <a href="#catch">Today’s catch</a>
+        <a href="#menu">Menu</a>
+        <a href="#story">About</a>
+        <a href="#visit">Visit</a>
+      </nav>
+      <a href="#book" class="btn btn--outline nav__cta">Reserve</a>
+      <button class="nav__toggle" aria-expanded="false" aria-controls="mobile-menu" data-menu-toggle>
+        <span class="sr-only">Open menu</span>
+        <span class="nav__burger" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" data-mobile-menu hidden>
+    <nav aria-label="Mobile">
+      <a href="#catch">Today’s catch</a>
+      <a href="#menu">Menu</a>
+      <a href="#story">About</a>
+      <a href="#visit">Visit</a>
+      <a href="#book" class="btn btn--light">Reserve a table</a>
+    </nav>
+  </div>
+
+  <main id="main">
+    <!-- ============ Hero ============ -->
+    <section class="hero" id="top">
+      <img class="hero__bg" src="assets/img/terrace.jpg" alt="" width="1600" height="1200">
+      <div class="hero__inner wrap">
+        <p class="eyebrow">Coastal kitchen &amp; raw bar · Portland, Maine</p>
+        <h1 class="hero__title">Cooked a few hundred yards from where it landed.</h1>
+        <p class="hero__lede">Oysters, wood-grilled fish and a menu written each morning around what the day boats bring in.</p>
+        <div class="hero__actions">
+          <a href="#book" class="btn btn--light">Reserve a table</a>
+          <a href="#menu" class="btn btn--outline">View the menu</a>
+        </div>
+      </div>
+      <div class="hero__bar">
+        <div class="wrap hero__bar-inner">
+          <p><span class="label">Today</span><span data-open-status>Open today</span></p>
+          <p><span class="label">Address</span>212 Wharf Street, Portland</p>
+          <p><span class="label">Reservations</span><a href="tel:+12075550148">(207) 555-0148</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Today's catch ============ -->
+    <section class="section catch" id="catch" aria-labelledby="catch-title">
+      <div class="wrap">
+        <header class="section__head">
+          <div>
+            <p class="eyebrow eyebrow--dark">On the board</p>
+            <h2 id="catch-title" class="h2">Today’s catch</h2>
+          </div>
+          <p class="section__intro">The board changes every morning. When something sells out, it’s gone until the boats go out again.</p>
+        </header>
+
+        <ol class="board">
+          <li class="board__row" data-landed="5:40">
+            <img src="assets/img/trout.jpg" alt="" loading="lazy">
+            <span class="board__name">Rainbow trout</span>
+            <span class="board__from">River farm, Kennebec</span>
+            <span class="board__how">Brown butter, capers</span>
+            <span class="board__time" data-ago></span>
+          </li>
+          <li class="board__row" data-landed="6:15">
+            <img src="assets/img/octopus.jpg" alt="" loading="lazy">
+            <span class="board__name">Atlantic octopus</span>
+            <span class="board__from">Day boat <i>Mary Ellen</i></span>
+            <span class="board__how">Charred, smoked paprika</span>
+            <span class="board__time" data-ago></span>
+          </li>
+          <li class="board__row" data-landed="6:50">
+            <img src="assets/img/prawns.jpg" alt="" loading="lazy">
+            <span class="board__name">Gulf shrimp</span>
+            <span class="board__from">Day boat <i>Northern Star</i></span>
+            <span class="board__how">Garlic, chilli, sourdough</span>
+            <span class="board__time" data-ago></span>
+          </li>
+          <li class="board__row" data-landed="7:05">
+            <img src="assets/img/salmon.jpg" alt="" loading="lazy">
+            <span class="board__name">King salmon</span>
+            <span class="board__from">Line-caught, Casco Bay</span>
+            <span class="board__how">Crisp skin, creamed greens</span>
+            <span class="board__time" data-ago></span>
+          </li>
+          <li class="board__row is-sold">
+            <img src="assets/img/hero-catch.jpg" alt="" loading="lazy">
+            <span class="board__name">Red snapper</span>
+            <span class="board__from">Day boat <i>Mary Ellen</i></span>
+            <span class="board__how">Whole, from the grill</span>
+            <span class="board__time">Sold out</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ Menu ============ -->
+    <section class="section menu" id="menu" aria-labelledby="menu-title">
+      <div class="wrap menu__grid">
+        <div class="menu__side">
+          <p class="eyebrow eyebrow--dark">Dinner, Tuesday to Sunday</p>
+          <h2 id="menu-title" class="h2">The menu</h2>
+          <p class="menu__note">Ask your server what’s just come off the boat. Tell us about allergies when you book and the kitchen will plan around you.</p>
+          <div class="menu__photos" data-menu-photos>
+            <img src="assets/img/prawn-bowl.jpg" alt="" data-for="raw" class="is-active">
+            <img src="assets/img/octopus.jpg" alt="" data-for="small" loading="lazy">
+            <img src="assets/img/salmon-dark.jpg" alt="" data-for="grill" loading="lazy">
+            <img src="assets/img/tart.jpg" alt="" data-for="sweet" loading="lazy">
+          </div>
+        </div>
+
+        <div class="menu__main">
+          <div class="tabs" role="tablist" aria-label="Menu sections" data-tabs>
+            <button role="tab" id="tab-raw" aria-controls="panel-raw" aria-selected="true" data-tab="raw">Raw bar</button>
+            <button role="tab" id="tab-small" aria-controls="panel-small" aria-selected="false" tabindex="-1" data-tab="small">Small plates</button>
+            <button role="tab" id="tab-grill" aria-controls="panel-grill" aria-selected="false" tabindex="-1" data-tab="grill">From the grill</button>
+            <button role="tab" id="tab-sweet" aria-controls="panel-sweet" aria-selected="false" tabindex="-1" data-tab="sweet">Dessert</button>
+          </div>
+
+          <div class="panel is-active" role="tabpanel" id="panel-raw" aria-labelledby="tab-raw" data-panel="raw">
+            <ul class="dishes">
+              <li><h3>Oysters on ice</h3><span class="dishes__price">4 ea</span><p>Three varieties daily, mignonette, lemon, house hot sauce</p></li>
+              <li><h3>Scallop crudo</h3><span class="dishes__price">19</span><p>Yuzu, green apple, toasted pumpkin seed oil</p></li>
+              <li><h3>Tuna tartare</h3><span class="dishes__price">21</span><p>Smoked soy, cucumber, crispy shallot, nori crackers</p></li>
+              <li><h3>Shrimp cocktail</h3><span class="dishes__price">18</span><p>Poached Gulf shrimp, horseradish, cocktail sauce</p></li>
+              <li><h3>The tower</h3><span class="dishes__price">95</span><p>A dozen oysters, shrimp, crab claws, crudo and clams, for two to four</p></li>
+            </ul>
+          </div>
+
+          <div class="panel" role="tabpanel" id="panel-small" aria-labelledby="tab-small" data-panel="small" hidden>
+            <ul class="dishes">
+              <li><h3>Charred octopus</h3><span class="dishes__price">22</span><p>Smoked paprika, crushed potatoes, salsa verde</p></li>
+              <li><h3>Garlic shrimp</h3><span class="dishes__price">17</span><p>Chilli, parsley, white wine, grilled sourdough</p></li>
+              <li><h3>Crab toast</h3><span class="dishes__price">19</span><p>Brown and white crab, brown butter, pickled celery</p></li>
+              <li><h3>Clam chowder</h3><span class="dishes__price">14</span><p>Smoked bacon, little necks, oyster crackers</p></li>
+              <li><h3>Fried squid</h3><span class="dishes__price">15</span><p>Semolina crust, lemon aioli, pickled chilli</p></li>
+            </ul>
+          </div>
+
+          <div class="panel" role="tabpanel" id="panel-grill" aria-labelledby="tab-grill" data-panel="grill" hidden>
+            <ul class="dishes">
+              <li><h3>King salmon</h3><span class="dishes__price">36</span><p>Crisp skin, creamed greens, roasted cherry tomatoes</p></li>
+              <li><h3>Whole fish of the day</h3><span class="dishes__price">MP</span><p>Grilled over oak, charred lemon, garden herbs</p></li>
+              <li><h3>Half lobster</h3><span class="dishes__price">48</span><p>Garlic and seaweed butter, hand-cut fries</p></li>
+              <li><h3>Hanger steak</h3><span class="dishes__price">38</span><p>Bone marrow butter, watercress</p></li>
+              <li><h3>Hispi cabbage</h3><span class="dishes__price">24</span><p>Miso glaze, toasted hazelnut, crispy onions</p></li>
+            </ul>
+          </div>
+
+          <div class="panel" role="tabpanel" id="panel-sweet" aria-labelledby="tab-sweet" data-panel="sweet" hidden>
+            <ul class="dishes">
+              <li><h3>Chocolate tart</h3><span class="dishes__price">13</span><p>Sea salt, crème fraîche, blueberries</p></li>
+              <li><h3>Lemon posset</h3><span class="dishes__price">11</span><p>Shortbread, candied peel</p></li>
+              <li><h3>Brown butter ice cream</h3><span class="dishes__price">9</span><p>Honeycomb, olive oil</p></li>
+              <li><h3>Cheese from the coast</h3><span class="dishes__price">18</span><p>Three local cheeses, oat crackers, fig chutney</p></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Story ============ -->
+    <section class="section story" id="story" aria-labelledby="story-title">
+      <div class="wrap story__grid">
+        <figure class="story__photo">
+          <img src="assets/img/room.jpg" alt="The dining room with timber tables and large windows." loading="lazy">
+        </figure>
+        <div class="story__text">
+          <p class="eyebrow eyebrow--dark">About</p>
+          <h2 id="story-title" class="h2">An old net loft on the wharf</h2>
+          <p>Saltmarsh opened in 2019 in a converted net loft overlooking the harbour. We buy from six boats we know by name, and we write the menu after we see what they’ve caught.</p>
+          <p>Nothing is complicated. Good fish, a hot grill, bright sauces, and a room where you can hear the people you came with.</p>
+          <dl class="facts">
+            <div><dt>Since</dt><dd>2019</dd></div>
+            <div><dt>Day boats</dt><dd>6</dd></div>
+            <div><dt>Seats</dt><dd>64</dd></div>
+          </dl>
+          <blockquote class="quote">
+            <p>“If the fish is right, my job is mostly to stay out of its way.”</p>
+            <footer>Maya Okafor, Head Chef</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Gallery ============ -->
+    <section class="gallery" aria-label="Photos from the restaurant">
+      <div class="gallery__grid">
+        <img class="g1" src="assets/img/dining.jpg" alt="Guests sharing plates at a busy table." loading="lazy">
+        <img class="g2" src="assets/img/cocktails.jpg" alt="Three cocktails on the bar with fresh fruit." loading="lazy">
+        <img class="g3" src="assets/img/old-fashioned.jpg" alt="An old fashioned being poured over a large ice cube." loading="lazy">
+        <img class="g4" src="assets/img/chef.jpg" alt="Chef slicing chillies and cucumber on a board." loading="lazy">
+        <img class="g5" src="assets/img/octopus.jpg" alt="Grilled octopus and shrimp platter with lemon." loading="lazy">
+      </div>
+    </section>
+
+    <!-- ============ Reviews ============ -->
+    <section class="section reviews" aria-labelledby="reviews-title">
+      <div class="wrap">
+        <header class="section__head">
+          <div>
+            <p class="eyebrow eyebrow--dark">Guests</p>
+            <h2 id="reviews-title" class="h2">Kind words</h2>
+          </div>
+        </header>
+        <div class="reviews__grid">
+          <figure class="review">
+            <blockquote>“The staff remembered our anniversary before we said a word. The whole fish was the best thing I’ve eaten this year.”</blockquote>
+            <figcaption>Hannah <span>Table for four</span></figcaption>
+          </figure>
+          <figure class="review">
+            <blockquote>“Sat at the raw bar alone on a Tuesday, had a dozen oysters and a glass of Muscadet, and talked to the shucker about tides for an hour.”</blockquote>
+            <figcaption>Daniel <span>Raw bar regular</span></figcaption>
+          </figure>
+          <figure class="review">
+            <blockquote>“They planned an entire shellfish-free menu for my sister without any fuss. It didn’t feel like a compromise at all.”</blockquote>
+            <figcaption>Priya <span>Birthday dinner for eight</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Booking ============ -->
+    <section class="section book" id="book" aria-labelledby="book-title">
+      <div class="wrap book__grid">
+        <div class="book__intro">
+          <p class="eyebrow">Reservations</p>
+          <h2 id="book-title" class="h2">Reserve a table</h2>
+          <p>We hold seats at the raw bar for walk-ins every night. For parties larger than eight, call us and we’ll set up the long table.</p>
+          <a class="book__phone" href="tel:+12075550148">(207) 555-0148</a>
+        </div>
+
+        <form class="form" data-form novalidate>
+          <div class="form__body" data-form-body>
+            <div class="form__row">
+              <div class="field">
+                <span class="field__label" id="guests-label">Guests</span>
+                <div class="stepper" role="group" aria-labelledby="guests-label">
+                  <button type="button" data-step="-1" aria-label="Fewer guests">−</button>
+                  <output data-guests aria-live="polite">2</output>
+                  <button type="button" data-step="1" aria-label="More guests">+</button>
+                </div>
+              </div>
+              <div class="field">
+                <label class="field__label" for="date">Date</label>
+                <input type="date" id="date" name="date" required data-date>
+              </div>
+            </div>
+
+            <fieldset class="field">
+              <legend class="field__label">Time</legend>
+              <div class="times">
+                <label><input type="radio" name="time" value="5:30pm"><span>5:30</span></label>
+                <label><input type="radio" name="time" value="6:00pm"><span>6:00</span></label>
+                <label><input type="radio" name="time" value="6:45pm"><span>6:45</span></label>
+                <label><input type="radio" name="time" value="7:30pm" checked><span>7:30</span></label>
+                <label><input type="radio" name="time" value="8:15pm"><span>8:15</span></label>
+                <label><input type="radio" name="time" value="9:00pm"><span>9:00</span></label>
+              </div>
+            </fieldset>
+
+            <div class="form__row">
+              <div class="field">
+                <label class="field__label" for="name">Name</label>
+                <input type="text" id="name" name="name" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label class="field__label" for="email">Email</label>
+                <input type="email" id="email" name="email" autocomplete="email" required>
+              </div>
+            </div>
+
+            <p class="form__error" data-form-error role="alert"></p>
+            <button type="submit" class="btn btn--dark btn--block">Confirm reservation</button>
+          </div>
+
+          <div class="form__done" data-form-done hidden tabindex="-1">
+            <svg class="form__tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+            <h3>Your table is reserved</h3>
+            <p data-form-summary></p>
+            <button type="button" class="btn btn--outline-dark" data-form-reset>Make another booking</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ Footer ============ -->
+  <footer class="foot" id="visit">
+    <div class="wrap foot__grid">
+      <div class="foot__brand">
+        <p class="foot__logo">Saltmarsh</p>
+        <p>Coastal kitchen &amp; raw bar on Portland’s waterfront.</p>
+      </div>
+      <div>
+        <h2 class="foot__h">Visit</h2>
+        <address>212 Wharf Street<br>Portland, ME 04101</address>
+        <a href="#" class="foot__link">Get directions</a>
+      </div>
+      <div>
+        <h2 class="foot__h">Hours</h2>
+        <dl class="hours">
+          <div><dt>Monday</dt><dd>Closed</dd></div>
+          <div><dt>Tue – Thu</dt><dd>5 – 10pm</dd></div>
+          <div><dt>Fri – Sat</dt><dd>5 – 11pm</dd></div>
+          <div><dt>Sunday</dt><dd>12 – 9pm</dd></div>
+        </dl>
+      </div>
+      <div>
+        <h2 class="foot__h">Contact</h2>
+        <a href="mailto:hello@saltmarsh.example" class="foot__link">hello@saltmarsh.example</a>
+        <a href="tel:+12075550148" class="foot__link">(207) 555-0148</a>
+        <div class="foot__social">
+          <a href="#" class="foot__link">Instagram</a>
+        </div>
+      </div>
+    </div>
+    <div class="wrap foot__bottom">
+      <p>© <span data-year>2026</span> Saltmarsh</p>
+      <p>Sample website. All details are fictional.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
